@@ -59,3 +59,5 @@ Consultar las respuestas registradas en Excel.
 Tipo de prototipo
 
 Producto mínimo viable (MVP) desarrollado mediante herramientas sin código.
+enlace del prototipo:
+https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=xVcOo9YQ50CbuWUlY7wb5qZb944SoiVMnbcSfnwFzOFUOTMzMTFIUVhUT1RDWlNXR1FRN1VQUjY4Mi4u
