@@ -1,0 +1,28 @@
+<mxfile host="Electron">
+  <diagram name="Página-1" id="27xoAvHsoMcHyoq_m5lm">
+    <mxGraphModel dx="1042" dy="626" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="A7uW148SagMS669HyT1j-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;text-align: justify;&quot;&gt;&lt;strong style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;CONSULTAR INFORMACIÓN&lt;/strong&gt;&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;buscar por palabra clave&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;seleccionar asignatura&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;avisos&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;tareas&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;documebtos&amp;nbsp;&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;publicaciones anteriores&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="210" width="270" x="490" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="A7uW148SagMS669HyT1j-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;text-align: justify;&quot;&gt;&lt;strong style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;REGISTRAR INFORMACIÓN&lt;/strong&gt;&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;nombre docente&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;asignatura&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;tipo de informacion&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;titulo&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;facha&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;descripcion&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;enlace de documento&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="210" width="270" x="60" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="A7uW148SagMS669HyT1j-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Pantalla del docente" vertex="1">
+          <mxGeometry height="30" width="120" x="130" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="A7uW148SagMS669HyT1j-10" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Pantalla del estudiante" vertex="1">
+          <mxGeometry height="30" width="130" x="570" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="A7uW148SagMS669HyT1j-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="enviar" vertex="1">
+          <mxGeometry height="30" width="270" x="60" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="A7uW148SagMS669HyT1j-17" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="ayuda&amp;nbsp;" vertex="1">
+          <mxGeometry height="30" width="270" x="490" y="330" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
